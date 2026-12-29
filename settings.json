@@ -1,0 +1,109 @@
+{
+  "name": "AFK Bot",
+  "bot-account": {
+    "username": "AFK_Bot",
+    "password": "",
+    "type": "offline"
+  },
+  "server": {
+    "ip": "Flash95xsmp.aternos.me",
+    "port": 18998,
+    "version": "26.1",
+    "try-creative": false,
+    "status-check": "auto",
+    "auto-version": true,
+    "version-fallback": [
+      "1.21.11",
+      "1.21.8",
+      "1.21.4",
+      "1.20.6",
+      "1.20.1"
+    ]
+  },
+  "position": {
+    "enabled": true,
+    "x": 0,
+    "y": 100,
+    "z": 0
+  },
+  "utils": {
+    "auto-auth": {
+      "enabled": true,
+      "password": "AfkBot2026x"
+    },
+    "anti-afk": {
+      "enabled": true,
+      "sneak": true
+    },
+    "chat-messages": {
+      "enabled": true,
+      "repeat": true,
+      "repeat-delay": 120,
+      "messages": [
+        "Just vibing here",
+        "Anyone building something cool?",
+        "Looking for diamonds, no luck yet",
+        "Hope no creepers show up today",
+        "Hey everyone, hope you're having a good day",
+        "Good luck with your builds"
+      ]
+    },
+    "chat-log": true,
+    "auto-reconnect": true,
+    "auto-reconnect-delay": 2000,
+    "max-reconnect-delay": 120000
+  },
+  "movement": {
+    "enabled": true,
+    "circle-walk": {
+      "enabled": true,
+      "radius": 4,
+      "speed": 3000
+    },
+    "look-around": {
+      "enabled": true,
+      "interval": 5000
+    },
+    "random-jump": {
+      "enabled": true,
+      "interval": 10000
+    }
+  },
+  "modules": {
+    "avoidMobs": true,
+    "combat": true,
+    "beds": false,
+    "chat": true,
+    "console-commands": true
+  },
+  "combat": {
+    "attack-mobs": true,
+    "auto-eat": true
+  },
+  "beds": {
+    "pick-up-day": false,
+    "place-night": false
+  },
+  "discord": {
+    "enabled": false,
+    "webhookUrl": "",
+    "events": {
+      "connect": true,
+      "disconnect": true,
+      "chat": false
+    }
+  },
+  "chat": {
+    "respond": true,
+    "owners": [],
+    "tp-owners": []
+  },
+  "commands": {
+    "enabled": true,
+    "prefix": "!"
+  },
+  "ai": {
+    "enabled": true,
+    "model": "claude-haiku-5-5"
+  }
+}
